@@ -1,0 +1,22 @@
+#header{
+    backdrop-filter: blur(8px);
+    & nav{
+        & ul{
+            & a{
+                transition: all 0.2s linear;
+
+                @apply text-slate-400 hover:text-slate-300 hover:underline underline-offset-2;
+
+                &.current-route{
+                    @apply hover:text-slate-50 text-slate-50 font-bold underline underline-offset-4 hover:underline-offset-4;
+                }
+            }
+        }
+
+        &.mobile-nav{
+            & ul{
+                transition: width 0.2s linear;
+            }
+        }
+    }
+}
